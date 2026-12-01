@@ -34,7 +34,7 @@ export default function CV() {
             <a href="https://github.com/abdoalsir" target="_blank" rel="noreferrer">GitHub ↗</a><br />
             {PROFILE.linkedin && <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
           </p>
-          <a href={CV_FILES.onePage} className="btn btn-primary cv-download" download>
+          <a href={CV_FILES.onePage} className="btn btn-outline cv-download" download>
             Download 1-Page CV
           </a>
           {CV_FILES.twoPage && (
