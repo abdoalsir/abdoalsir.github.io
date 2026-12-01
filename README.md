@@ -89,4 +89,4 @@ the repo's Settings → Pages, set the source to the `gh-pages` branch.
 
 ## Content workflow
 
-Projects, papers and training sessions come from a Google Sheet (see `README-ADMIN.md`), with built-in fallback data in `src/data/*.json`. Links, photo and CV file names live in `src/data/config.js`.
+Projects, papers and training sessions live in `src/data/projects.json`, `papers.json` and `sessions.json`. Edit them, then `git push` and `npm run deploy`. Links, photo and CV file names live in `src/data/config.js`.

@@ -7,24 +7,18 @@ export const PROFILE = {
   email: 'abdulrahmanalsir4@gmail.com',
   github: 'https://github.com/abdoalsir',
   // Paste your real LinkedIn URL between the quotes:
-  linkedin: 'https://www.linkedin.com/in/abdulrahman-sirelkhatim-18585b22a/',
+  linkedin: '',
   // Formspree form ID for the contact form (the part after /f/):
-  formspreeId: 'xwleozle',
+  formspreeId: '',
 }
 
 // ------------------------------------------------------------
-//  GOOGLE SHEET (the "admin dashboard")
+//  (Google Sheet support is switched off)
 //  After following README-ADMIN.md, paste the three "Publish to web
 //  → CSV" links here. Leave a link empty ('') and that page simply
 //  uses the data bundled in the site.
 // ------------------------------------------------------------
-export const SHEET = {
-  projects: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQRJKtSiKMScCwMt5veVUUl50udUUC5jxXTWLOR_ylhPyKWbeoPSfkMKUZYyaGhng0S1WhRxRaIKpoR/pub?gid=1762776004&single=true&output=csv',
-  papers: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQRJKtSiKMScCwMt5veVUUl50udUUC5jxXTWLOR_ylhPyKWbeoPSfkMKUZYyaGhng0S1WhRxRaIKpoR/pub?gid=1395232083&single=true&output=csv',
-  sessions: 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQRJKtSiKMScCwMt5veVUUl50udUUC5jxXTWLOR_ylhPyKWbeoPSfkMKUZYyaGhng0S1WhRxRaIKpoR/pub?gid=1012130023&single=true&output=csv',
-  // Link that opens the sheet for editing (for the /admin page button):
-  editUrl: 'https://docs.google.com/spreadsheets/d/1t9vq-G1xY1_BBzsGlg74fbcZsVqVYkblnRDowm0HzTc/edit?usp=sharing',
-}
+export const SHEET = { projects: '', papers: '', sessions: '', editUrl: '' } // unused: content is edited in src/data/*.json
 
 // CV downloads. Files live in /public/cv/. Leave `full` empty to hide that button.
 export const CV_FILES = {

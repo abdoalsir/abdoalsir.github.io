@@ -61,7 +61,7 @@ export default function Home() {
             <div className="kicker">About</div>
             <h2 className="section-title">Clinical training, applied to data</h2>
             <p>
-              Since October 2025 I have delivered {COUNTS.delivered} data analysis projects for MD, MBBS, clinical
+              Since 10/2025 I have delivered {COUNTS.delivered} data analysis projects for MD, MBBS, clinical
               master and doctoral researchers across 10+ specialties: study design, cleaning, regression and
               survival models, diagnostic evaluation, publication-ready figures and thesis defence slides.
             </p>
@@ -71,8 +71,7 @@ export default function Home() {
               Hospital. I have held senior roles as SUMSA President and SCSD Deputy Director.
             </p>
             <p>
-              Next: graduate study in computational neuroscience. The neuroimaging project is the first step,
-              built around what a clinician actually needs from a diagnostic model.
+              Next: building on this work in public health, health management and health data.
             </p>
           </Reveal>
           <Reveal as="div">

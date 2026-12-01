@@ -8,8 +8,7 @@ export default function Contact() {
         <Reveal>
           <h1 className="section-title">Contact</h1>
           <p className="section-sub">
-            I'm currently open to remote data analysis collaborations, research assistant positions, and
-            graduate study opportunities.
+            I am open to professional opportunities, data analysis collaborations and graduate study.
           </p>
         </Reveal>
 
@@ -40,8 +39,7 @@ export default function Contact() {
               </li>
             </ul>
             <div className="open-note">
-              I am currently open to remote data analysis collaborations, research assistant positions,
-              and graduate study opportunities.
+              I am open to professional opportunities, data analysis collaborations and graduate study.
             </div>
           </Reveal>
 

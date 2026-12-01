@@ -10,7 +10,6 @@ import HCICS from './pages/HCICS.jsx'
 import Training from './pages/Training.jsx'
 import CV from './pages/CV.jsx'
 import Contact from './pages/Contact.jsx'
-import Admin from './pages/Admin.jsx'
 
 function ScrollTop() {
   const { pathname } = useLocation()
@@ -33,7 +32,6 @@ export default function App() {
           <Route path="/training" element={<Training />} />
           <Route path="/cv" element={<CV />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/admin" element={<Admin />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>

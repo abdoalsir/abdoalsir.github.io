@@ -4,12 +4,13 @@ import StatStrip from '../components/StatStrip.jsx'
 import { Link } from 'react-router-dom'
 import { PROFILE, CV_FILES } from '../data/config.js'
 import Photo from '../components/Photo.jsx'
+import { useSessions, sessionStats } from '../lib/data.js'
 
-const STATS = [
+const makeStats = (st) => [
   { num: '25', label: 'Data analysis projects delivered' },
   { num: '800+', label: 'Students served as SUMSA President' },
   { num: '14,000+', label: 'Documents archived from scratch' },
-  { num: '43', label: 'Facilitation sessions, 106 hours' },
+  { num: String(st.count), label: `Facilitation sessions, ${st.hours} hours` },
   { num: '400+', label: 'Voters in the 2026 SUMSA election' },
   { num: '371', label: 'Partnership letters drafted' },
   { num: '650', label: 'Patients served leading a field mission' },
@@ -17,6 +18,9 @@ const STATS = [
 ]
 
 export default function CV() {
+  const { sessions } = useSessions()
+  const st = sessionStats(sessions)
+  const STATS = makeStats(st)
   return (
     <section>
       <div className="container cv-layout">
@@ -60,9 +64,8 @@ export default function CV() {
               and health data scientist, with progressively responsible leadership roles across medical
               student organizations serving 800+ members, national and international healthcare networks,
               and a surgical development consortium — all while completing medical education through four
-              major disruptions. I combine clinical neuroscience training with machine learning and
-              statistical analysis, aimed at health data science research and graduate study in
-              computational neuroscience.
+              major disruptions. I combine clinical training with data analysis, human resources and
+              organizational management experience, with a focus on health data and health management.
             </p>
           </Reveal>
 
@@ -78,7 +81,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Bachelor of Medicine, Bachelor of Surgery (MBBS)</div>
-              <div className="cv-entry-meta">Sudan University of Science and Technology · Nov 2018 – Jul 2026 · GPA 3.24/4.0 · 22nd of 127 · First Degree Honors</div>
+              <div className="cv-entry-meta">Sudan University of Science and Technology · 11/2018 – 07/2026 · GPA 3.24/4.0 · 22nd of 127</div>
               <p style={{ marginTop: 6 }}>
                 Maintained academic progression through the 2019 revolution (10-month closure), COVID-19
                 (6-month closure), a 2021 faculty strike (6 months), and ongoing displacement since the
@@ -88,18 +91,18 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Certificate in Computer &amp; Data Science</div>
-              <div className="cv-entry-meta">MIT Emerging Talent Program · Nov 2024 – Dec 2025 · 5% acceptance rate</div>
+              <div className="cv-entry-meta">MIT Emerging Talent Program · 11/2024 – 12/2025 · 5% acceptance rate</div>
               <p style={{ marginTop: 6 }}>
                 Capstone: the <Link to="/hcics">Humanitarian Crisis Intelligence and Communication System</Link>.
               </p>
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Pan African Youth Leadership Program</div>
-              <div className="cv-entry-meta">University of Texas at Austin · US Department of State · Jul 2017</div>
+              <div className="cv-entry-meta">University of Texas at Austin · US Department of State · 07/2017</div>
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Access Micro-scholarship Program</div>
-              <div className="cv-entry-meta">US Embassy Khartoum · Nov 2015 – Nov 2017</div>
+              <div className="cv-entry-meta">US Embassy Khartoum · 11/2015 – 11/2017</div>
               <p style={{ marginTop: 6 }}>
                 Two-year program for outstanding high school students — 600+ hours of intensive English
                 instruction, ICDL computer skills, and community service.
@@ -115,7 +118,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Freelance Health Data Analyst</div>
-              <div className="cv-entry-meta">Self-Employed · Oct 2025 – Present</div>
+              <div className="cv-entry-meta">Self-Employed · 10/2025 – Present</div>
               <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
                 <li>25 complete data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
                 <li>Full-service support: study design, data cleaning, regression modeling, survival analysis, diagnostic evaluation</li>
@@ -124,10 +127,22 @@ export default function CV() {
               </ul>
             </div>
             <div className="cv-entry">
-              <div className="cv-entry-title">Deputy Director, Resources &amp; Excellence Management</div>
-              <div className="cv-entry-meta">Sudanese Consortium for Surgical Development (SCSD) · Aug 2024 – May 2026</div>
+              <div className="cv-entry-title">Organizer, Nursing Fundamentals Course (Nursing to Lead Project)</div>
+              <div className="cv-entry-meta">Sharg Alneel Hospital · 10/2026 – 12/2026</div>
               <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
-                <li>Led recruitment across 4 departments — 80+ applications reviewed, 20–30 interviews conducted</li>
+                <li>Support implementation of the curriculum and facilitators' guide across six batches</li>
+                <li>Deliver training sessions, averaging 18 hours per week</li>
+                <li>Engage participants, assist facilitators, manage session time and record attendance</li>
+              </ul>
+            </div>
+            <div className="cv-entry">
+              <div className="cv-entry-title">Deputy Director, Resources &amp; Excellence Management</div>
+              <div className="cv-entry-meta">Sudanese Consortium for Surgical Development (SCSD) · 08/2024 – 05/2026</div>
+              <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
+                <li>Supported the department director in running the human resources function for a pan-Sudanese surgical advancement consortium with a signed MoU with the Federal Ministry of Health</li>
+                <li>Recruitment: opened 5+ calls and reviewed 80+ applications across 4 departments plus the COO Assistant position; conducted 20–30 interviews</li>
+                <li>Managed candidate screening and onboarding</li>
+                <li>Ran performance management: monthly recognition, performance feedback systems, and conflict resolution with inactive members across all departments</li>
                 <li>Defined KPIs for every organizational position, from Chief Visionary Officer to entry-level officers</li>
                 <li>Acted as department director during a 5-week absence, attending executive board meetings</li>
               </ul>
@@ -147,14 +162,14 @@ export default function CV() {
 
             <Accordion
               title="Advisory Board Member"
-              meta="6-member board · Aug 2026"
+              meta="6-member board · 08/2026"
               bullets={[
                 "Invited by SUMSA's current leadership to join its first-ever Advisory Board, a sign that the governance systems built in earlier terms keep evolving without the original leadership",
               ]}
             />
             <Accordion
               title="President"
-              meta="800+ students · Mar – Dec 2025"
+              meta="800+ students · 03/2025 – 12/2025"
               defaultOpen
               bullets={[
                 "Rebuilt SUMSA from near-collapse — personally recruited the executive committee and restored full operational capacity within 2 months",
@@ -167,7 +182,7 @@ export default function CV() {
             />
             <Accordion
               title="Secretary General"
-              meta="7-member executive committee · Feb – Dec 2023"
+              meta="7-member executive committee · 02/2023 – 12/2023"
               defaultOpen
               bullets={[
                 "Directed all association operations as de facto president (no president elected that year)",
@@ -180,7 +195,7 @@ export default function CV() {
             />
             <Accordion
               title="Head of Elections Committee"
-              meta="Oct – Dec 2025"
+              meta="10/2025 – 12/2025"
               bullets={[
                 "Managed the full 2026 electoral process: nominations, eligibility verification, voting, and results",
                 "Built a Google Forms voting system with 4-section identity verification",
@@ -189,7 +204,7 @@ export default function CV() {
             />
             <Accordion
               title="Fundraising Committee Head"
-              meta="8-member committee · Jun – Sep 2025"
+              meta="8-member committee · 06/2025 – 09/2025"
               bullets={[
                 "Led an 8-member committee supporting students financially affected by the April 2023 conflict",
                 "Directed ~$500 equivalent in support to 15+ students since June 2025",
@@ -198,7 +213,7 @@ export default function CV() {
             />
             <Accordion
               title="External Affairs Secretary"
-              meta="Jun 2022 – Jan 2023"
+              meta="06/2022 – 01/2023"
               bullets={[
                 "Drafted and managed 371 letters to government bodies, NGOs, and international organizations — a single-day record of 59 letters for a funding deadline",
                 "Secured $14,000+ in financial and in-kind support for the White Nile Medical Mission",
@@ -216,7 +231,7 @@ export default function CV() {
             />
             <Accordion
               title="Batch Coordinator"
-              meta="SUST College of Medicine · May 2022 – Jul 2026"
+              meta="SUST College of Medicine · 05/2022 – 07/2026"
               bullets={[
                 "Primary liaison between a 4-member coordination team and an academic batch of 130+ students",
                 "Coordinated batch-wide academic support and communication with faculty and administration through final years of medical school",
@@ -237,7 +252,7 @@ export default function CV() {
 
             <Accordion
               title="General Assistant, SCOPE National"
-              meta="MedSIN-Sudan · Jan – Dec 2023"
+              meta="MedSIN-Sudan · 01/2023 – 12/2023"
               bullets={[
                 "Organized the first-ever Online General Assembly post-conflict, achieving one of the highest satisfaction rates of any standing committee",
                 "Represented MedSIN-Sudan SCOPE at IFMSA international sessions and delegation meetings",
@@ -245,7 +260,7 @@ export default function CV() {
             />
             <Accordion
               title="Capacity Building Development Assistant, SCOPE National"
-              meta="MedSIN-Sudan · Jul – Dec 2021"
+              meta="MedSIN-Sudan · 07/2021 – 12/2021"
               defaultOpen
               bullets={[
                 "Organized the first national SCOPE activity in 5 years — a 3-day Global Health and Universal Health Coverage workshop",
@@ -256,7 +271,7 @@ export default function CV() {
             />
             <Accordion
               title="Vice President for External Affairs"
-              meta="MedSIN-SUMSA · Jun 2022 – Jan 2023"
+              meta="MedSIN-SUMSA · 06/2022 – 01/2023"
               bullets={[
                 "Represented SUMSA at national LMO meetings with the MedSIN-Sudan Executive Board",
                 "Sat on the MedSIN-SUMSA 3-year strategy drafting committee",
@@ -264,7 +279,7 @@ export default function CV() {
             />
             <Accordion
               title="Local Exchange Officer (LEO), SCOPE"
-              meta="MedSIN-SUMSA · Jun 2021 – May 2022"
+              meta="MedSIN-SUMSA · 06/2021 – 05/2022"
               bullets={[
                 "Organized and facilitated training sessions; submitted monthly committee reports",
                 "Advanced exchange-program activation requirements, securing dean's approval",
@@ -272,7 +287,7 @@ export default function CV() {
             />
             <Accordion
               title="Development Assistant, SCOPE"
-              meta="MedSIN-SUMSA · Jun 2020 – Jan 2021"
+              meta="MedSIN-SUMSA · 06/2020 – 01/2021"
               bullets={[
                 "Supported SCOPE office establishment during its founding phase",
                 "Co-organized 2 training sessions including international IFMSA facilitator coordination",
@@ -280,7 +295,7 @@ export default function CV() {
             />
             <Accordion
               title="SCOPE Initiatives Reform — Small Working Group"
-              meta="IFMSA International Team · Nov 2023 – Jun 2024"
+              meta="IFMSA International Team · 11/2023 – 06/2024"
               bullets={[
                 "Researched and drafted sections of the SCOPE Initiatives manual, distributed to SCOPE members worldwide",
               ]}
@@ -290,16 +305,8 @@ export default function CV() {
               meta="MedSIN-Sudan General Assembly · 2022"
               bullets={["Managed plenary sessions: presentation, attendance, minutes, and voting oversight"]}
             />
-            <Accordion
-              title="Organizer, Fundamentals of Nursing Course"
-              meta="Sharg Alneel Hospital · Oct – Dec 2026"
-              bullets={[
-                "Support delivery of the curriculum and facilitators' guide, keeping sessions on schedule",
-                "Delivered 3 sessions to nursing staff: Medical Ethics, Professionalism and Patients' Rights; Counselling Skills; Vital-Sign Technique and Monitoring",
-              ]}
-            />
             <p style={{ marginTop: 10, fontSize: '0.9rem' }}>
-              <strong>Total facilitation record:</strong> 43 sessions, 106 hours across 7 years (2019–2026).
+              <strong>Total facilitation record:</strong> {st.count} sessions, {st.hours} hours across {st.yearSpan} years.
               Certified Facilitator, IFMSA PRET Training, Egypt (2022).
             </p>
           </Reveal>
@@ -320,13 +327,13 @@ export default function CV() {
                 households (1,355 persons), conducted 26 key informant interviews, and built 8
                 standardized structured-observation checklists spanning infrastructure, drug availability,
                 and reproductive health programme performance. Main author of the final report submitted to
-                SUST's Department of Community Medicine. (April 2026)
+                SUST's Department of Community Medicine. (04/2026)
               </p>
             </div>
 
             <div className="cv-entry">
               <div className="cv-entry-title">Group Head, SUMSA Medical Mission — Garri Area</div>
-              <div className="cv-entry-meta">Khartoum State · Jun 2026</div>
+              <div className="cv-entry-meta">Khartoum State · 06/2026</div>
               <p style={{ marginTop: 6 }}>
                 Led a field deployment of 32 students, 8 lab members, a pharmacist, and security, serving
                 600–650 patients in one of Khartoum's most war-affected areas — overseeing 6 offices from
@@ -335,11 +342,11 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Vice Head, Organizing Committee — SUMSA Medical Mission</div>
-              <div className="cv-entry-meta">Garri · Dec 2025 – Sep 2026</div>
+              <div className="cv-entry-meta">Garri · 12/2025 – 09/2026</div>
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Executive Board Representative — White Nile State Medical Mission</div>
-              <div className="cv-entry-meta">Feb 2023</div>
+              <div className="cv-entry-meta">02/2023</div>
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">MBBS Clinical Training</div>
@@ -377,9 +384,9 @@ export default function CV() {
 
             <Link to="/training" className="project-link-card">
               <div className="project-link-card-title">Facilitation portfolio</div>
-              <div className="project-link-card-meta">IFMSA Certified Facilitator · 43 sessions · 106 hours</div>
+              <div className="project-link-card-meta">IFMSA Certified Facilitator · {st.count} sessions · {st.hours} hours</div>
               <div className="project-link-card-desc">
-                Session log across 9 universities, 2020–2026. See the record →
+                Session log across {st.universities} universities, 2020–2026. See the record →
               </div>
             </Link>
 
@@ -390,6 +397,15 @@ export default function CV() {
                 Geospatial platform fusing IOM displacement data with health-facility data for Sudan. Read more →
               </div>
             </Link>
+
+            <div className="project-link-card" style={{ borderLeftColor: 'var(--border)', cursor: 'default' }}>
+              <div className="project-link-card-title">Certificate Generation Application</div>
+              <div className="project-link-card-meta">Python · Verification system · SUMSA and Daman Medical Training and Research Center</div>
+              <div className="project-link-card-desc">
+                Certificate generation application with a verification system, built for SUMSA and Daman
+                Medical Training and Research Center.
+              </div>
+            </div>
 
             <div className="project-link-card" style={{ borderLeftColor: 'var(--border)', cursor: 'default' }}>
               <div className="project-link-card-title">SpaceX Falcon 9 Landing Prediction</div>

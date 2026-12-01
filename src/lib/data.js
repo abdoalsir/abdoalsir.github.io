@@ -37,7 +37,7 @@ export function sessionStats(sessions) {
   const years = by('year').sort((a, b) => a.key - b.key)
   const orgs = by('organization').sort((a, b) => b.h - a.h)
   const online = sessions.filter((s) => /online/i.test(s.format))
-  const unis = new Set(sessions.map((s) => s.university).filter((u) => u && u !== '—'))
+  const unis = new Set(sessions.map((s) => s.university).filter((u) => /universit/i.test(u || '')))
   const yearSpan = years.length ? years[years.length - 1].key - years[0].key + 1 : 0
   return {
     count: sessions.length, hours: sum(sessions), universities: unis.size, yearSpan, years, orgs,
