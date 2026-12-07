@@ -25,7 +25,7 @@ export default function Projects() {
           <div className="kicker">Data analysis</div>
           <h1 className="section-title">Research Portfolio</h1>
           <p className="section-sub">
-            {projects.length} completed analyses so far, each with its own repository. Open a project for the
+            {projects.length + upcoming.length} completed analyses so far ({projects.length} published below, the rest being added), each with its own repository. Open a project for the
             research question, methods and figures.
           </p>
         </Reveal>
@@ -40,7 +40,7 @@ export default function Projects() {
 
         {upcoming.length > 0 && active === 'all' && (
           <div className="upcoming">
-            <div className="kicker">In progress</div>
+            <div className="kicker">Being added</div>
             <div className="upcoming-grid">
               {upcoming.map((p) => (
                 <div className="upcoming-card" key={p.id}>

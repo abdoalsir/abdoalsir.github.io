@@ -7,9 +7,9 @@ import Photo from '../components/Photo.jsx'
 import { useSessions, sessionStats } from '../lib/data.js'
 
 const makeStats = (st) => [
-  { num: '25', label: 'Data analysis projects delivered' },
+  { num: '25', label: 'Data analysis projects completed' },
   { num: '800+', label: 'Students served as SUMSA President' },
-  { num: '14,000+', label: 'Documents archived from scratch' },
+  { num: '13,000+', label: 'Documents archived from scratch' },
   { num: String(st.count), label: `Facilitation sessions, ${st.hours} hours` },
   { num: '400+', label: 'Voters in the 2026 SUMSA election' },
   { num: '371', label: 'Partnership letters drafted' },
@@ -34,7 +34,7 @@ export default function CV() {
             <a href="https://github.com/abdoalsir" target="_blank" rel="noreferrer">GitHub ↗</a><br />
             {PROFILE.linkedin && <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
           </p>
-          <a href={CV_FILES.onePage} className="btn btn-outline cv-download" download>
+          <a href={CV_FILES.onePage} className="btn btn-primary cv-download" download>
             Download 1-Page CV
           </a>
           {CV_FILES.twoPage && (
@@ -81,7 +81,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Bachelor of Medicine, Bachelor of Surgery (MBBS)</div>
-              <div className="cv-entry-meta">Sudan University of Science and Technology · 11/2018 – 07/2026 · GPA 3.24/4.0 · 22nd of 127</div>
+              <div className="cv-entry-meta">Sudan University of Science and Technology · 11/2018 – 10/2026 · CGPA 3.24/4.0 · 22nd of 127 · Degree awarded 10/2026</div>
               <p style={{ marginTop: 6 }}>
                 Maintained academic progression through the 2019 revolution (10-month closure), COVID-19
                 (6-month closure), a 2021 faculty strike (6 months), and ongoing displacement since the
@@ -91,7 +91,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Certificate in Computer &amp; Data Science</div>
-              <div className="cv-entry-meta">MIT Emerging Talent Program · 11/2024 – 12/2025 · 5% acceptance rate</div>
+              <div className="cv-entry-meta">MIT Emerging Talent Program · 11/2024 – 12/2025 · 2% acceptance rate</div>
               <p style={{ marginTop: 6 }}>
                 Capstone: the <Link to="/hcics">Humanitarian Crisis Intelligence and Communication System</Link>.
               </p>
@@ -118,12 +118,12 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Freelance Health Data Analyst</div>
-              <div className="cv-entry-meta">Self-Employed · 10/2025 – Present</div>
+              <div className="cv-entry-meta">Self-Employed · 10/2025 – 10/2026</div>
               <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
-                <li>25 complete data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
+                <li>25 completed data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
                 <li>Full-service support: study design, data cleaning, regression modeling, survival analysis, diagnostic evaluation</li>
                 <li>11 thesis defense presentations prepared — all clients successfully defended</li>
-                <li>Earned first income within 6 weeks while supporting family through displacement</li>
+                <li>Tools: Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib, seaborn), SPSS, Excel</li>
               </ul>
             </div>
             <div className="cv-entry">
@@ -143,7 +143,10 @@ export default function CV() {
                 <li>Recruitment: opened 5+ calls and reviewed 80+ applications across 4 departments plus the COO Assistant position; conducted 20–30 interviews</li>
                 <li>Managed candidate screening and onboarding</li>
                 <li>Ran performance management: monthly recognition, performance feedback systems, and conflict resolution with inactive members across all departments</li>
-                <li>Defined KPIs for every organizational position, from Chief Visionary Officer to entry-level officers</li>
+                <li>Designed continuous professional development programs, including an organizational training framework and capacity-building initiatives</li>
+                <li>Defined KPIs for every organizational position, from Chief Visionary Officer to entry-level officers, and developed the annual monitoring and evaluation framework for all departments</li>
+                <li>Built and launched the organization's website from scratch (HTML/CSS/PHP), maintained with the Communications and Advocacy Department</li>
+                <li>Drafted partnership guidelines, operational frameworks and strategic planning documents; managed Board of Advisors engagement</li>
                 <li>Acted as department director during a 5-week absence, attending executive board meetings</li>
               </ul>
             </div>
@@ -173,9 +176,11 @@ export default function CV() {
               defaultOpen
               bullets={[
                 "Rebuilt SUMSA from near-collapse — personally recruited the executive committee and restored full operational capacity within 2 months",
-                "Designed the SUMSA M&E system: term management, member database, weighted 5-pillar evaluation, automated award generation",
-                "Co-coordinated MedXplore 2025 — a 7-day orientation program for 465 students (56% of the student body)",
+                "Built the SUMSA M&E mobile app: term management, member database, weighted 5-pillar evaluation, automated award generation",
+                "Built a Windows certificate generation program with QR-code verification, unique certificate IDs and bulk generation",
+                "Co-coordinated MedXplore 2025 — an 8-day online orientation program for 465 students (56% of the student body)",
                 "Led SPDP, a 16-session professional development program attended by 216 members",
+                "Designed a credit-hours system tied to M&E evaluation scores, and formed an independent evaluation committee with its own bylaws",
                 "Led constitutional reform ratified by 400+ voters — every proposed amendment passed",
                 "Headed the Elections Committee: built an automated vote-tabulation system for 400+ voters, results announced within 24 hours",
               ]}
@@ -186,9 +191,9 @@ export default function CV() {
               defaultOpen
               bullets={[
                 "Directed all association operations as de facto president (no president elected that year)",
-                "Built a 14,000+ document digital archive from scratch over 3 months, sourced from 38+ email accounts and multiple platforms",
+                "Built a 13,000+ document digital archive from scratch over 3 months, sourced from 38+ email accounts and multiple platforms",
                 "Organized 36 meetings, drafted every agenda, and published minutes within 48 hours each time",
-                "Coordinated fundraising that raised the SDG equivalent of ~$5,000, supporting 98+ war-affected students",
+                "Led fundraising coordination that raised 12,000,000+ SDG (~$5,000), supporting 98+ war-affected students",
                 "Achieved 100% constitutional compliance across the term",
                 "Diagnosed 3 systemic organizational defects and proposed the archive, evaluation system, and credit-hours system later implemented as President",
               ]}
@@ -207,7 +212,7 @@ export default function CV() {
               meta="8-member committee · 06/2025 – 09/2025"
               bullets={[
                 "Led an 8-member committee supporting students financially affected by the April 2023 conflict",
-                "Directed ~$500 equivalent in support to 15+ students since June 2025",
+                "Since June 2025, served 15+ students with 1,200,000+ SDG in direct support",
                 "Committee total since August 2023: 98+ students supported, ~$5,000 equivalent raised",
               ]}
             />
@@ -221,12 +226,17 @@ export default function CV() {
               ]}
             />
             <Accordion
-              title="Students Council Member (Board Member)"
-              meta="2019–2021, 2022, 2023, 2025"
+              title="Representative of the Executive Board, White Nile Medical Mission"
+              meta="SUMSA · 2023"
               bullets={[
-                "Approved internal regulations, strategic plans, and periodic performance reports",
-                "Oversaw and monitored executive committee activities",
-                "Sat on 7 interview committees across SUMSA and MedSIN-SUMSA",
+                "Represented the SUMSA executive board at the White Nile medical mission",
+              ]}
+            />
+            <Accordion
+              title="Students Council Member"
+              meta="SUMSA · four terms (2019, 2021, 2022–2023, 2025)"
+              bullets={[
+                "Served on the SUMSA students council across four terms",
               ]}
             />
             <Accordion
@@ -246,7 +256,7 @@ export default function CV() {
               <h2>International Experience — IFMSA / MedSIN-Sudan</h2>
             </div>
             <p className="journey-section-intro">
-              Seven roles across Sudan's national representative body in the International Federation of
+              Eight roles across Sudan's national representative body in the International Federation of
               Medical Students' Associations, spanning exchange programs and global health education.
             </p>
 
@@ -254,7 +264,7 @@ export default function CV() {
               title="General Assistant, SCOPE National"
               meta="MedSIN-Sudan · 01/2023 – 12/2023"
               bullets={[
-                "Organized the first-ever Online General Assembly post-conflict, achieving one of the highest satisfaction rates of any standing committee",
+                "Organized the first-ever online SCOPE sessions in the MedSIN-Sudan General Assembly post-conflict, achieving one of the highest satisfaction rates of any standing committee",
                 "Represented MedSIN-Sudan SCOPE at IFMSA international sessions and delegation meetings",
               ]}
             />
@@ -302,8 +312,13 @@ export default function CV() {
             />
             <Accordion
               title="SCOPE Plenary Secretary"
-              meta="MedSIN-Sudan General Assembly · 2022"
+              meta="MedSIN-Sudan General Assembly · 10/2022"
               bullets={["Managed plenary sessions: presentation, attendance, minutes, and voting oversight"]}
+            />
+            <Accordion
+              title="Certified Facilitator"
+              meta="IFMSA · PRET Training, Egypt · 05/2022"
+              bullets={["Certified at the Professional and Research Exchange Training on exchange-program management and facilitation methodology"]}
             />
             <p style={{ marginTop: 10, fontSize: '0.9rem' }}>
               <strong>Total facilitation record:</strong> {st.count} sessions, {st.hours} hours across {st.yearSpan} years.
@@ -342,11 +357,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Vice Head, Organizing Committee — SUMSA Medical Mission</div>
-              <div className="cv-entry-meta">Garri · 12/2025 – 09/2026</div>
-            </div>
-            <div className="cv-entry">
-              <div className="cv-entry-title">Executive Board Representative — White Nile State Medical Mission</div>
-              <div className="cv-entry-meta">02/2023</div>
+              <div className="cv-entry-meta">Garri · 12/2025 – 08/2026</div>
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">MBBS Clinical Training</div>
@@ -367,7 +378,7 @@ export default function CV() {
 
             <Link to="/projects" className="project-link-card">
               <div className="project-link-card-title">25 Medical Research Data Analysis Projects</div>
-              <div className="project-link-card-meta">Freelance · Python · SPSS · 2024–2026</div>
+              <div className="project-link-card-meta">Freelance · Python · SPSS · 10/2025 – 10/2026</div>
               <div className="project-link-card-desc">
                 Infectious disease, psychiatry, ophthalmology, maternal health, and medical education
                 research. Full portfolio →
@@ -399,6 +410,15 @@ export default function CV() {
             </Link>
 
             <div className="project-link-card" style={{ borderLeftColor: 'var(--border)', cursor: 'default' }}>
+              <div className="project-link-card-title">SUMSA M&amp;E Mobile App</div>
+              <div className="project-link-card-meta">Flutter · 5-pillar weighted evaluation · 11/2025</div>
+              <div className="project-link-card-desc">
+                Term creation, member management, monthly, quarterly and annual evaluations, automated award
+                scoring and progress charts.
+              </div>
+            </div>
+
+            <div className="project-link-card" style={{ borderLeftColor: 'var(--border)', cursor: 'default' }}>
               <div className="project-link-card-title">Certificate Generation Application</div>
               <div className="project-link-card-meta">Python · Verification system · SUMSA and Daman Medical Training and Research Center</div>
               <div className="project-link-card-desc">
@@ -427,6 +447,10 @@ export default function CV() {
               <div className="skill-cat-card">
                 <h4>Programming &amp; Data Science</h4>
                 <p>Python (pandas, NumPy, scikit-learn, SciPy, statsmodels, GeoPandas) · SPSS · SQL · Jupyter · VS Code</p>
+              </div>
+              <div className="skill-cat-card">
+                <h4>Software Development</h4>
+                <p>Flutter (mobile) · HTML/CSS/PHP · Windows application development · Git/GitHub · Google Apps Script</p>
               </div>
               <div className="skill-cat-card">
                 <h4>Productivity &amp; Collaboration</h4>
@@ -468,15 +492,17 @@ export default function CV() {
           <Reveal as="div" className="cv-section">
             <h3>Certifications &amp; Professional Development</h3>
             <ul style={{ color: 'var(--text-soft)', paddingLeft: 20 }}>
-              <li>IBM Data Science Professional Certificate — Coursera, 2024</li>
+              <li>Duolingo English Test 140/160 — 10/2026</li>
+              <li>IBM Data Science Professional Certificate — Coursera, 02/2024</li>
               <li>DeepLearning.AI Mathematics for ML and Data Science — Coursera, 2025</li>
               <li>Google Project Management Professional Certificate — Coursera, 2024</li>
               <li>IBM Data Science Fundamentals with Python and SQL — Coursera, 2024</li>
               <li>MITx 6.00.1x &amp; 6.00.2x, Introduction to CS &amp; Computational Thinking — edX, 2025</li>
               <li>MIT Emerging Talent Program — Foundation Track, 2024</li>
-              <li>Certified Facilitator — IFMSA PRET Training, Egypt, 2022 (90+ hours of facilitation training)</li>
-              <li>IFMSA Online Global Health Advocacy (OGHA) Workshop — 2022</li>
-              <li>Research Methodology Workshop — MedStat, 2021</li>
+              <li>Certified Facilitator — IFMSA PRET Training, Egypt, 05/2022</li>
+              <li>IFMSA Online Global Health Advocacy (OGHA) Workshop — 09/2022 – 10/2022</li>
+              <li>Research Methodology Workshop — MedStat, 01/2021</li>
+              <li>Member, MedSIN-Sudan Delegation to IFMSA March Meeting 2024 (online)</li>
             </ul>
           </Reveal>
 
@@ -484,7 +510,7 @@ export default function CV() {
             <h3>Languages</h3>
             <ul style={{ color: 'var(--text-soft)', paddingLeft: 20 }}>
               <li>Arabic — Native</li>
-              <li>English — Fluent (C1, Duolingo English Test 140), 600+ hours of intensive instruction</li>
+              <li>English — Fluent (C1), 600+ hours of intensive instruction</li>
             </ul>
           </Reveal>
 

@@ -441,7 +441,7 @@
   "hours": 1.0
  },
  {
-  "session": "Personal learning plan+ Professional role, ethics, rights and accountability",
+  "session": "Personal learning plan + Professional role, ethics, rights and accountability",
   "date": "2026-11-04",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
@@ -522,7 +522,7 @@
   "hours": 1.0
  },
  {
-  "session": "Personal learning plan+ Professional role, ethics, rights and accountability",
+  "session": "Personal learning plan + Professional role, ethics, rights and accountability",
   "date": "2026-11-14",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
@@ -603,7 +603,7 @@
   "hours": 1.0
  },
  {
-  "session": "Personal learning plan+ Professional role, ethics, rights and accountability",
+  "session": "Personal learning plan + Professional role, ethics, rights and accountability",
   "date": "2026-11-23",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
@@ -650,6 +650,150 @@
  {
   "session": "Deterioration, escalation and falls prevention",
   "date": "2026-11-27",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Orientation and safety briefing",
+  "date": "2026-12-02",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Transformational Nursing Leadership, From Task Execution to Patient-Centered Leadership",
+  "date": "2026-12-02",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Dignity, privacy and therapeutic communication, Communication role-play and documentation practice",
+  "date": "2026-12-02",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Personal learning plan + Professional role, ethics, rights and accountability",
+  "date": "2026-12-02",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Vital-sign technique, interpretation and Monitoring",
+  "date": "2026-12-03",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 2.5
+ },
+ {
+  "session": "ISBAR handover and teach-back",
+  "date": "2026-12-05",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Ethics, counselling & breaking bad news",
+  "date": "2026-12-05",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Evidence based practice + Indicators, audit, incident learning and root-cause thinking",
+  "date": "2026-12-05",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 4.0
+ },
+ {
+  "session": "Deterioration, escalation and falls prevention",
+  "date": "2026-12-05",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Hand Hygiene (Alcohol, Routine and Surgical)",
+  "date": "2026-12-06",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 0.5
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-10-24",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-10-28",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-09",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-17",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-26",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-12-03",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
   "format": "Physical",

@@ -12,13 +12,13 @@ const METRICS = [
   ['Consistency', 'Check that cases with the same predicted class get spatially consistent explanations, within each dataset.'],
 ]
 const TIMELINE = [
-  ['1', '27 Aug – 3 Sep', 'Literature review, proposal lock'],
-  ['2–3', '4 – 18 Sep', 'Data acquisition and preprocessing'],
-  ['4–7', '19 Sep – 17 Oct', 'Baseline training'],
-  ['8–10', '18 Oct – 8 Nov', 'Domain-shift evaluation'],
-  ['11–13', '9 – 30 Nov', 'Explainability analysis'],
-  ['14–15', '1 – 15 Dec', 'Mobile deployment'],
-  ['16', '15 – 22 Dec', 'Write-up'],
+  ['1', 'Literature review, proposal lock'],
+  ['2–3', 'Data acquisition and preprocessing'],
+  ['4–7', 'Baseline training'],
+  ['8–10', 'Domain-shift evaluation'],
+  ['11–13', 'Explainability analysis'],
+  ['14–15', 'Mobile deployment'],
+  ['16', 'Write-up'],
 ]
 const LIMITS = [
   'The datasets do not match: tumour-labelled training data against tumour-free evaluation data. This is a robustness stress test and is described that way throughout.',
@@ -33,7 +33,7 @@ export default function Neuroimaging() {
     <section>
       <div className="container">
         <Reveal>
-          <span className="status-badge">● Active research · proposal dated 27 Aug 2026</span>
+          <span className="status-badge">● Proposal completed · execution pending (proposal dated 27 Aug 2026)</span>
           <h1 className="section-title">
             Evaluating Deep Learning Brain Tumour Classification on African Neuroimaging Data
           </h1>
@@ -103,12 +103,12 @@ export default function Neuroimaging() {
         </Reveal>
 
         <Reveal as="div">
-          <h2 className="h-sm" style={{ marginTop: 40 }}>16-week plan</h2>
+          <h2 className="h-sm" style={{ marginTop: 40 }}>Planned 16-week timeline (not yet started)</h2>
           <table className="plain-table">
-            <thead><tr><th>Weeks</th><th>2026</th><th>Deliverable</th></tr></thead>
-            <tbody>{TIMELINE.map((r) => <tr key={r[0]}><td>{r[0]}</td><td>{r[1]}</td><td>{r[2]}</td></tr>)}</tbody>
+            <thead><tr><th>Weeks</th><th>Deliverable</th></tr></thead>
+            <tbody>{TIMELINE.map((r) => <tr key={r[0]}><td>{r[0]}</td><td>{r[1]}</td></tr>)}</tbody>
           </table>
-          <p style={{ fontSize: '0.9rem' }}>Self-funded: the only anticipated cost is internet access.</p>
+          <p style={{ fontSize: '0.9rem' }}>Execution was paused while I worked at Sharg Alneel Hospital and has not restarted, so there are no results yet. Self-funded: the only anticipated cost is internet access.</p>
         </Reveal>
 
         <Reveal as="div">

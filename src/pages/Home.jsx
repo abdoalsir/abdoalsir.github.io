@@ -3,16 +3,15 @@ import Reveal from '../components/Reveal.jsx'
 import PulseSignature from '../components/PulseSignature.jsx'
 import Photo from '../components/Photo.jsx'
 import { useProjects, usePapers, useSessions, sessionStats } from '../lib/data.js'
-import { COUNTS } from '../data/config.js'
 
 export default function Home() {
-  const { projects } = useProjects()
+  const { projects, upcoming } = useProjects()
   const { papers } = usePapers()
   const { sessions } = useSessions()
   const st = sessionStats(sessions)
 
   const tiles = [
-    { to: '/projects', num: projects.length, label: 'analysis projects documented', sub: `${COUNTS.delivered} delivered in total` },
+    { to: '/projects', num: projects.length + upcoming.length, label: 'analysis projects completed', sub: `${upcoming.length} being added to the website` },
     { to: '/research', num: papers.length, label: 'papers, reports and proposals', sub: 'trauma care, stroke, rural health, neuroimaging AI' },
     { to: '/training', num: st.hours, label: 'hours of facilitation', sub: `${st.count} sessions · ${st.universities} universities` },
     { to: '/cv', num: '800+', label: 'students led as SUMSA President', sub: 'plus SCSD, MedSIN, IFMSA roles' },
@@ -29,7 +28,7 @@ export default function Home() {
             <p className="hero-tagline">Bridging clinical medicine and computational research</p>
             <p className="hero-sentence">
               MBBS (Sudan University of Science and Technology, 2026). I analyse clinical data for researchers,
-              study how Sudan's health system holds up under conflict, and am building a deep-learning project on
+              study how Sudan's health system holds up under conflict, and have written a deep-learning research proposal on
               African brain MRI. All of it done through revolution, a pandemic, a strike and a war.
             </p>
             <div className="hero-ctas">
@@ -61,7 +60,7 @@ export default function Home() {
             <div className="kicker">About</div>
             <h2 className="section-title">Clinical training, applied to data</h2>
             <p>
-              Since 10/2025 I have delivered {COUNTS.delivered} data analysis projects for MD, MBBS, clinical
+              Since 10/2025 I have completed {projects.length + upcoming.length} data analysis projects for MD, MBBS, clinical
               master and doctoral researchers across 10+ specialties: study design, cleaning, regression and
               survival models, diagnostic evaluation, publication-ready figures and thesis defence slides.
             </p>

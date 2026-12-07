@@ -90,3 +90,10 @@ the repo's Settings → Pages, set the source to the `gh-pages` branch.
 ## Content workflow
 
 Projects, papers and training sessions live in `src/data/projects.json`, `papers.json` and `sessions.json`. Edit them, then `git push` and `npm run deploy`. Links, photo and CV file names live in `src/data/config.js`.
+
+## Adding training sessions (manual)
+1. Open `src/data/sessions.json`.
+2. Copy the last `{ ... }` block, paste it after that block, and put a comma between the two blocks.
+3. Edit the fields: session, date (YYYY-MM-DD), organization, university, format ("Online" or "Physical"), language, hours (number).
+4. Publish: `git add .`, `git commit -m "Add sessions"`, `git push`, `npm run deploy`.
+Totals on the Home, Training and CV pages update automatically.

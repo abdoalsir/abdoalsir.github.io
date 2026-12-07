@@ -17,7 +17,7 @@ export default function Navbar() {
     <nav className="navbar">
       <div className="container">
         <NavLink to="/" className="nav-logo" onClick={() => setOpen(false)}>
-          Abdulrahman Sirelkatim
+          Abdulrahman Sirelkhatim
         </NavLink>
         <button className="nav-toggle" aria-label="Toggle menu" onClick={() => setOpen((o) => !o)}>
           {open ? '✕' : '☰'}
