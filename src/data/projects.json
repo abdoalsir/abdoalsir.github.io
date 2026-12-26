@@ -802,38 +802,87 @@
  },
  {
   "id": 24,
-  "shortTitle": "Project being added",
-  "fullTitle": "Project being added",
-  "category": "",
+  "shortTitle": "Reading Comprehension — Culture, QAR & Background Knowledge",
+  "fullTitle": "Reading Comprehension by Cultural Familiarity, QAR Type and Background Knowledge: A Within-Participant Study",
+  "category": "medical-education",
   "degreeType": "",
   "year": 2026,
-  "sampleSize": "",
-  "description": "Completed. The write-up, figures and repository are being added to this page.",
-  "researchQuestion": "",
-  "methods": [],
-  "tools": [],
-  "githubLink": "",
+  "sampleSize": "N = 196 participants (2,352 observations)",
+  "description": "Statistical analysis of a within-participant reading comprehension dataset. Participants scored far higher on culturally familiar texts (25.3 vs 17.7 of 30). Cultural familiarity interacted with QAR type, driven by Schematic questions, and background knowledge moderated the culture effect.",
+  "researchQuestion": "Does the effect of QAR question type on comprehension depend on cultural familiarity, and does background knowledge explain or moderate the cultural difference?",
+  "methods": [
+   "Binomial mixed-effects model (GLMM, participant random intercept)",
+   "Paired t-tests with Cohen's dz",
+   "Likelihood-ratio tests",
+   "Holm-adjusted contrasts",
+   "Sensitivity analyses and replication across text pairs"
+  ],
+  "tools": [
+   "R (lme4, geepack)",
+   "Python",
+   "pandas",
+   "Jupyter"
+  ],
+  "githubLink": "https://github.com/abdoalsir/reading-comprehension-qar-culture-2026",
   "presentationLink": null,
   "hasPresentation": false,
-  "status": "in-progress",
-  "figures": []
+  "figures": [
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/reading-comprehension-qar-culture-2026/main/5_figures/fig03_observed_means_by_culture_qar.png",
+    "caption": "Observed proportion correct by cultural familiarity and QAR type"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/reading-comprehension-qar-culture-2026/main/5_figures/fig04_full_model_odds_ratios.png",
+    "caption": "Full-model odds ratios"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/reading-comprehension-qar-culture-2026/main/5_figures/fig08_observed_means_by_text_pair.png",
+    "caption": "Observed proportion correct by text pair"
+   }
+  ],
+  "status": "completed"
  },
  {
   "id": 25,
-  "shortTitle": "Project being added",
-  "fullTitle": "Project being added",
-  "category": "",
-  "degreeType": "",
-  "year": 2026,
-  "sampleSize": "",
-  "description": "Completed. The write-up, figures and repository are being added to this page.",
-  "researchQuestion": "",
-  "methods": [],
-  "tools": [],
-  "githubLink": "",
+  "shortTitle": "Stroke KAP Study — Khartoum",
+  "fullTitle": "Stroke Knowledge, Attitudes, and Practices Among the Sudanese Population, Khartoum 2025",
+  "category": "non-communicable-diseases",
+  "degreeType": "MBBS",
+  "year": 2025,
+  "sampleSize": "N = 473 Sudanese adults",
+  "description": "MBBS graduation thesis (group project of five students). Knowledge of stroke was poor in 77.2% of respondents, attitudes were good in 63.2%, and practices were poor in 46.3%. Education was the strongest predictor of all three domains.",
+  "researchQuestion": "What do Sudanese adults in urban and rural Khartoum know about stroke, how do they act on it, and which sociodemographic factors are associated with knowledge, attitudes and practices?",
+  "methods": [
+   "Descriptive statistics",
+   "Cronbach's alpha",
+   "Spearman correlation",
+   "Chi-square tests",
+   "Multiple linear regression",
+   "K-means cluster analysis"
+  ],
+  "tools": [
+   "Python",
+   "SPSS",
+   "pandas",
+   "matplotlib"
+  ],
+  "githubLink": "https://github.com/abdoalsir/stroke-kap-sudan-2025",
   "presentationLink": null,
   "hasPresentation": false,
-  "status": "in-progress",
-  "figures": []
+  "figures": [
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/stroke-kap-sudan-2025/main/5_figures/fig07_knowledge_item_accuracy.png",
+    "caption": "Knowledge item accuracy"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/stroke-kap-sudan-2025/main/5_figures/fig11_first_action_distribution.png",
+    "caption": "First action if stroke symptoms appear"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/stroke-kap-sudan-2025/main/5_figures/fig13_barriers_distribution.png",
+    "caption": "Barriers to seeking hospital care"
+   }
+  ],
+  "status": "completed"
  }
 ]

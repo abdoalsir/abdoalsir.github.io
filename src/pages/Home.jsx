@@ -23,7 +23,7 @@ export default function Home() {
         <PulseSignature />
         <div className="container hero-grid">
           <div>
-            <div className="hero-eyebrow">Medical Graduate · Health Data Scientist</div>
+            <div className="hero-eyebrow">Medical Graduate · Health Data Analyst · Medical Trainer</div>
             <h1>Abdulrahman Sirelkhatim Tagalsir Ali</h1>
             <p className="hero-tagline">Bridging clinical medicine and computational research</p>
             <p className="hero-sentence">

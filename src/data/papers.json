@@ -12,7 +12,7 @@
     "summary": "Measures how much a Western-trained brain tumour classifier degrades on low-field African MRI, and whether its Grad-CAM explanations stay trustworthy. Self-funded. The proposal is complete; execution is paused and not yet started, so there are no results.",
     "stats": "7,023|training images;16|week plan (not started);3|explainability metrics",
     "link": "/research/neuroimaging",
-    "pdf": "/papers/african-neuroimaging-ai-proposal.pdf"
+    "pdf": ""
   },
   {
     "id": 2,
@@ -27,7 +27,7 @@
     "summary": "Only 4.2% of respondents reported adequate equipment; 20.8% reported no preparedness and 8.3% felt fully prepared. START triage was applied inconsistently under overcrowding and staffing gaps.",
     "stats": "31|surgeons interviewed;4.2%|report adequate equipment;8.3%|feel fully prepared",
     "link": "",
-    "pdf": "/papers/hospital-preparedness-mcis.pdf"
+    "pdf": ""
   },
   {
     "id": 3,
@@ -42,7 +42,7 @@
     "summary": "70.8% reported inadequate critical equipment, yet 79.2% felt confident managing MCIs, with no link between confidence and prior training. None had received psychological support; busy hospitals saw up to 3,500 MCI cases a month.",
     "stats": "24|surgeons interviewed;79.2%|feel confident;0%|received psychological support",
     "link": "",
-    "pdf": "/papers/trauma-surgeons-preparedness-mci.pdf"
+    "pdf": ""
   },
   {
     "id": 4,
@@ -57,7 +57,7 @@
     "summary": "431 of 473 had heard of stroke, but only a minority could identify key symptoms or risk factors. Education was the strongest predictor of KAP scores; knowledge and attitudes correlated strongly, knowledge and practice only weakly.",
     "stats": "473|adults surveyed;91%|had heard of stroke;40.2%|named weakness / numbness",
     "link": "",
-    "pdf": "/papers/stroke-kap-study.pdf"
+    "pdf": ""
   },
   {
     "id": 5,
@@ -72,6 +72,6 @@
     "summary": "Malaria made up 49.7% of 13,418 OPD visits; 22.9% of assessed under-fives had severe acute malnutrition; doctor-to-population ratio was 1:8,250. Rural residency field work with a real research component.",
     "stats": "262|households surveyed;49.7%|of OPD visits were malaria;1:8,250|doctor to population",
     "link": "",
-    "pdf": "/papers/um-katti-hospital-assessment.pdf"
+    "pdf": ""
   }
 ]

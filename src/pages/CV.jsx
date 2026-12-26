@@ -34,7 +34,7 @@ export default function CV() {
             <a href="https://github.com/abdoalsir" target="_blank" rel="noreferrer">GitHub ↗</a><br />
             {PROFILE.linkedin && <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
           </p>
-          <a href={CV_FILES.onePage} className="btn btn-primary cv-download" download>
+          <a href={CV_FILES.onePage} className="btn btn-outline cv-download" download>
             Download 1-Page CV
           </a>
           {CV_FILES.twoPage && (
@@ -61,7 +61,7 @@ export default function CV() {
           <Reveal as="div" style={{ marginBottom: 8 }}>
             <p>
               First-generation medical graduate (MBBS, Sudan University of Science and Technology, 2026)
-              and health data scientist, with progressively responsible leadership roles across medical
+              and health data analyst, with progressively responsible leadership roles across medical
               student organizations serving 800+ members, national and international healthcare networks,
               and a surgical development consortium — all while completing medical education through four
               major disruptions. I combine clinical training with data analysis, human resources and

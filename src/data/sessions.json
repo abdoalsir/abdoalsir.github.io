@@ -360,6 +360,15 @@
   "hours": 3.0
  },
  {
+  "session": "Vital-sign technique, interpretation and Monitoring",
+  "date": "2026-10-01",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 3.0
+ },
+ {
   "session": "Medical Ethics, Professionalism & Patients' Rights",
   "date": "2026-10-21",
   "organization": "Sharg Alneel Hospital",
@@ -378,13 +387,22 @@
   "hours": 1.0
  },
  {
-  "session": "Vital-sign technique, interpretation and Monitoring",
-  "date": "2026-10-01",
+  "session": "Unit Improvement Project",
+  "date": "2026-10-24",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
   "format": "Physical",
   "language": "English",
-  "hours": 3.0
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-10-28",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
  },
  {
   "session": "ISBAR handover and teach-back",
@@ -477,6 +495,15 @@
   "hours": 1.0
  },
  {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-09",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
   "session": "Evidence based practice + Indicators, audit, incident learning and root-cause thinking",
   "date": "2026-11-11",
   "organization": "Sharg Alneel Hospital",
@@ -551,6 +578,15 @@
  {
   "session": "Ethics, counselling & breaking bad news",
   "date": "2026-11-16",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-17",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
   "format": "Physical",
@@ -639,6 +675,15 @@
   "hours": 1.0
  },
  {
+  "session": "Unit Improvement Project",
+  "date": "2026-11-26",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
   "session": "Evidence based practice + Indicators, audit, incident learning and root-cause thinking",
   "date": "2026-11-27",
   "organization": "Sharg Alneel Hospital",
@@ -702,6 +747,15 @@
   "hours": 2.5
  },
  {
+  "session": "Unit Improvement Project",
+  "date": "2026-12-03",
+  "organization": "Sharg Alneel Hospital",
+  "university": "Daman Medical Training and Research Center",
+  "format": "Physical",
+  "language": "English",
+  "hours": 1.0
+ },
+ {
   "session": "ISBAR handover and teach-back",
   "date": "2026-12-05",
   "organization": "Sharg Alneel Hospital",
@@ -747,57 +801,21 @@
   "hours": 0.5
  },
  {
-  "session": "Unit Improvement Project",
-  "date": "2026-10-24",
-  "organization": "Sharg Alneel Hospital",
-  "university": "Daman Medical Training and Research Center",
+  "session": "Non-Clinical Pathways",
+  "date": "2026-12-17",
+  "organization": "SUMSA",
+  "university": "Sudan University of Science and Technology",
   "format": "Physical",
   "language": "English",
   "hours": 1.0
  },
  {
-  "session": "Unit Improvement Project",
-  "date": "2026-10-28",
+  "session": "Communication in Clinical Practice",
+  "date": "2026-12-26",
   "organization": "Sharg Alneel Hospital",
   "university": "Daman Medical Training and Research Center",
   "format": "Physical",
   "language": "English",
-  "hours": 1.0
- },
- {
-  "session": "Unit Improvement Project",
-  "date": "2026-11-09",
-  "organization": "Sharg Alneel Hospital",
-  "university": "Daman Medical Training and Research Center",
-  "format": "Physical",
-  "language": "English",
-  "hours": 1.0
- },
- {
-  "session": "Unit Improvement Project",
-  "date": "2026-11-17",
-  "organization": "Sharg Alneel Hospital",
-  "university": "Daman Medical Training and Research Center",
-  "format": "Physical",
-  "language": "English",
-  "hours": 1.0
- },
- {
-  "session": "Unit Improvement Project",
-  "date": "2026-11-26",
-  "organization": "Sharg Alneel Hospital",
-  "university": "Daman Medical Training and Research Center",
-  "format": "Physical",
-  "language": "English",
-  "hours": 1.0
- },
- {
-  "session": "Unit Improvement Project",
-  "date": "2026-12-03",
-  "organization": "Sharg Alneel Hospital",
-  "university": "Daman Medical Training and Research Center",
-  "format": "Physical",
-  "language": "English",
-  "hours": 1.0
+  "hours": 4.0
  }
 ]
