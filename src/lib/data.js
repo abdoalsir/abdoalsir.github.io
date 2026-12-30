@@ -31,7 +31,7 @@ export function sessionStats(sessions) {
   const sum = (a) => a.reduce((t, x) => t + x.hours, 0)
   const by = (key) => {
     const m = new Map()
-    for (const s of sessions) { const k = s[key] || '—'; const e = m.get(k) || { key: k, n: 0, h: 0 }; e.n++; e.h += s.hours; m.set(k, e) }
+    for (const s of sessions) { const k = s[key] || '-'; const e = m.get(k) || { key: k, n: 0, h: 0 }; e.n++; e.h += s.hours; m.set(k, e) }
     return [...m.values()]
   }
   const years = by('year').sort((a, b) => a.key - b.key)

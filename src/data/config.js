@@ -1,5 +1,5 @@
 // ============================================================
-//  SITE SETTINGS — edit this one file for links and the sheet.
+//  SITE SETTINGS - edit this one file for links and the sheet.
 // ============================================================
 
 export const PROFILE = {

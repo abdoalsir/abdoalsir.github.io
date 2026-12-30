@@ -1,4 +1,4 @@
-# Abdulrahman Sirelkhatim — Portfolio Website
+# Abdulrahman Sirelkhatim - Portfolio Website
 
 React + Vite portfolio site showcasing 23 medical research projects, deployed to
 GitHub Pages at [abdoalsir.github.io](https://abdoalsir.github.io).
@@ -28,7 +28,7 @@ npm install
 npm run dev        # http://localhost:5173
 ```
 
-## Adding a new project — no code editing required
+## Adding a new project - no code editing required
 
 ```bash
 npm run admin
@@ -37,7 +37,7 @@ npm run admin
 This starts a local, private form in your terminal. It walks you through the
 project's details, writes the entry into `src/data/projects.json` in the right
 format, then automatically runs `git add`, `git commit`, and `git push` for
-you. GitHub Pages rebuilds automatically after the push — usually live within
+you. GitHub Pages rebuilds automatically after the push - usually live within
 a minute or two.
 
 Nothing here is public-facing. It only runs on your machine using your own
@@ -53,7 +53,7 @@ npm run deploy
 
 ## Manual edits
 
-You can also edit `src/data/projects.json` directly in any text editor — it's
+You can also edit `src/data/projects.json` directly in any text editor - it's
 a plain JSON array. Just keep the same field names as the existing entries.
 After editing, commit and push as usual (or use `npm run admin` next time to
 skip the manual JSON editing).

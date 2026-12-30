@@ -62,7 +62,7 @@ export default function Research() {
 
         <Reveal as="div" className="research-more">
           <Link to="/hcics" className="project-link-card">
-            <div className="project-link-card-title">HCICS — Humanitarian Crisis Intelligence and Communication System</div>
+            <div className="project-link-card-title">HCICS - Humanitarian Crisis Intelligence and Communication System</div>
             <div className="project-link-card-meta">MIT Emerging Talent capstone · Completed</div>
             <div className="project-link-card-desc">Geospatial platform linking displaced populations to health facilities in Sudan. Read more →</div>
           </Link>

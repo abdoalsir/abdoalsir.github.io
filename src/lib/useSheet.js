@@ -62,7 +62,7 @@ export function isoDate(v) {
  * useSheet(kind, url, fallback)
  * Returns { data, source: 'sheet' | 'bundled', error, count }.
  * Starts with the bundled data (instant), swaps to the live sheet when it loads.
- * If the sheet fails or is empty, the bundled data stays — the site never breaks.
+ * If the sheet fails or is empty, the bundled data stays - the site never breaks.
  */
 export function useSheet(kind, url, fallback) {
   const [state, setState] = useState({ data: fallback, source: 'bundled', error: null })

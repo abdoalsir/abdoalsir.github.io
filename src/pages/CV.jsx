@@ -7,7 +7,7 @@ import Photo from '../components/Photo.jsx'
 import { useSessions, sessionStats } from '../lib/data.js'
 
 const makeStats = (st) => [
-  { num: '25', label: 'Data analysis projects completed' },
+  { num: '29', label: 'Data analysis projects completed' },
   { num: '800+', label: 'Students served as SUMSA President' },
   { num: '13,000+', label: 'Documents archived from scratch' },
   { num: String(st.count), label: `Facilitation sessions, ${st.hours} hours` },
@@ -53,7 +53,7 @@ export default function CV() {
           <Reveal>
             <h1 className="section-title">My Journey</h1>
             <p className="section-sub">
-              Seven years of clinical training, organizational leadership, and data science —
+              Seven years of clinical training, organizational leadership, and data science -
               built through revolution, a pandemic, a faculty strike, and an ongoing war.
             </p>
           </Reveal>
@@ -63,7 +63,7 @@ export default function CV() {
               First-generation medical graduate (MBBS, Sudan University of Science and Technology, 2026)
               and health data analyst, with progressively responsible leadership roles across medical
               student organizations serving 800+ members, national and international healthcare networks,
-              and a surgical development consortium — all while completing medical education through four
+              and a surgical development consortium - all while completing medical education through four
               major disruptions. I combine clinical training with data analysis, human resources and
               organizational management experience, with a focus on health data and health management.
             </p>
@@ -86,7 +86,7 @@ export default function CV() {
                 Maintained academic progression through the 2019 revolution (10-month closure), COVID-19
                 (6-month closure), a 2021 faculty strike (6 months), and ongoing displacement since the
                 April 2023 armed conflict. Graduation thesis: "Knowledge, Attitudes and Practices on Stroke
-                Manifestations and Complications Among Sudanese Population, Khartoum 2025" — Grade A.
+                Manifestations and Complications Among Sudanese Population, Khartoum 2025" - Grade A.
               </p>
             </div>
             <div className="cv-entry">
@@ -104,7 +104,7 @@ export default function CV() {
               <div className="cv-entry-title">Access Micro-scholarship Program</div>
               <div className="cv-entry-meta">US Embassy Khartoum · 11/2015 – 11/2017</div>
               <p style={{ marginTop: 6 }}>
-                Two-year program for outstanding high school students — 600+ hours of intensive English
+                Two-year program for outstanding high school students - 600+ hours of intensive English
                 instruction, ICDL computer skills, and community service.
               </p>
             </div>
@@ -120,9 +120,9 @@ export default function CV() {
               <div className="cv-entry-title">Freelance Health Data Analyst</div>
               <div className="cv-entry-meta">Self-Employed · 10/2025 – 10/2026</div>
               <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
-                <li>25 completed data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
+                <li>29 completed data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
                 <li>Full-service support: study design, data cleaning, regression modeling, survival analysis, diagnostic evaluation</li>
-                <li>11 thesis defense presentations prepared — all clients successfully defended</li>
+                <li>11 thesis defense presentations prepared - all clients successfully defended</li>
                 <li>Tools: Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib, seaborn), SPSS, Excel</li>
               </ul>
             </div>
@@ -156,7 +156,7 @@ export default function CV() {
           <Reveal as="div" className="journey-section">
             <div className="journey-section-head">
               <span className="journey-section-num">03</span>
-              <h2>Organizational Leadership — SUMSA</h2>
+              <h2>Organizational Leadership - SUMSA</h2>
             </div>
             <p className="journey-section-intro">
               Progressively senior roles across the Sudan University Medical Students' Association,
@@ -175,13 +175,13 @@ export default function CV() {
               meta="800+ students · 03/2025 – 12/2025"
               defaultOpen
               bullets={[
-                "Rebuilt SUMSA from near-collapse — personally recruited the executive committee and restored full operational capacity within 2 months",
+                "Rebuilt SUMSA from near-collapse - personally recruited the executive committee and restored full operational capacity within 2 months",
                 "Built the SUMSA M&E mobile app: term management, member database, weighted 5-pillar evaluation, automated award generation",
                 "Built a Windows certificate generation program with QR-code verification, unique certificate IDs and bulk generation",
-                "Co-coordinated MedXplore 2025 — an 8-day online orientation program for 465 students (56% of the student body)",
+                "Co-coordinated MedXplore 2025 - an 8-day online orientation program for 465 students (56% of the student body)",
                 "Led SPDP, a 16-session professional development program attended by 216 members",
                 "Designed a credit-hours system tied to M&E evaluation scores, and formed an independent evaluation committee with its own bylaws",
-                "Led constitutional reform ratified by 400+ voters — every proposed amendment passed",
+                "Led constitutional reform ratified by 400+ voters - every proposed amendment passed",
                 "Headed the Elections Committee: built an automated vote-tabulation system for 400+ voters, results announced within 24 hours",
               ]}
             />
@@ -204,7 +204,7 @@ export default function CV() {
               bullets={[
                 "Managed the full 2026 electoral process: nominations, eligibility verification, voting, and results",
                 "Built a Google Forms voting system with 4-section identity verification",
-                "Built a Google Sheets App Script to tabulate 400+ votes by batch — results announced within 24 hours",
+                "Built a Google Sheets App Script to tabulate 400+ votes by batch - results announced within 24 hours",
               ]}
             />
             <Accordion
@@ -220,7 +220,7 @@ export default function CV() {
               title="External Affairs Secretary"
               meta="06/2022 – 01/2023"
               bullets={[
-                "Drafted and managed 371 letters to government bodies, NGOs, and international organizations — a single-day record of 59 letters for a funding deadline",
+                "Drafted and managed 371 letters to government bodies, NGOs, and international organizations - a single-day record of 59 letters for a funding deadline",
                 "Secured $14,000+ in financial and in-kind support for the White Nile Medical Mission",
                 "Represented the association at external events and signed collaboration contracts",
               ]}
@@ -253,7 +253,7 @@ export default function CV() {
           <Reveal as="div" className="journey-section">
             <div className="journey-section-head">
               <span className="journey-section-num">04</span>
-              <h2>International Experience — IFMSA / MedSIN-Sudan</h2>
+              <h2>International Experience - IFMSA / MedSIN-Sudan</h2>
             </div>
             <p className="journey-section-intro">
               Eight roles across Sudan's national representative body in the International Federation of
@@ -273,10 +273,10 @@ export default function CV() {
               meta="MedSIN-Sudan · 07/2021 – 12/2021"
               defaultOpen
               bullets={[
-                "Organized the first national SCOPE activity in 5 years — a 3-day Global Health and Universal Health Coverage workshop",
+                "Organized the first national SCOPE activity in 5 years - a 3-day Global Health and Universal Health Coverage workshop",
                 "Founded TNEF (Training National Exchange Facilitators): designed the curriculum and governance framework, growing certified facilitators from 7 to 20+; now an official SCOPE Sudan program",
                 "Drafted the first-ever SCOPE Sudan Capacity Building Guidelines",
-                "Named \"Assistant of the Term\" — 100% of planned objectives achieved",
+                "Named \"Assistant of the Term\" - 100% of planned objectives achieved",
               ]}
             />
             <Accordion
@@ -304,7 +304,7 @@ export default function CV() {
               ]}
             />
             <Accordion
-              title="SCOPE Initiatives Reform — Small Working Group"
+              title="SCOPE Initiatives Reform - Small Working Group"
               meta="IFMSA International Team · 11/2023 – 06/2024"
               bullets={[
                 "Researched and drafted sections of the SCOPE Initiatives manual, distributed to SCOPE members worldwide",
@@ -334,7 +334,7 @@ export default function CV() {
             </div>
 
             <div className="callout" style={{ borderLeftColor: 'var(--teal)', marginBottom: 20 }}>
-              <strong style={{ color: 'var(--navy)' }}>Rural Health Trainee — Um Katti Hospital, Karari Locality</strong>
+              <strong style={{ color: 'var(--navy)' }}>Rural Health Trainee - Um Katti Hospital, Karari Locality</strong>
               <p style={{ marginTop: 8, marginBottom: 0 }}>
                 As part of an 8-member student team, conducted the first comprehensive post-conflict
                 epidemiological baseline assessment of the sole referral facility for ~66,000 people
@@ -347,16 +347,16 @@ export default function CV() {
             </div>
 
             <div className="cv-entry">
-              <div className="cv-entry-title">Group Head, SUMSA Medical Mission — Garri Area</div>
+              <div className="cv-entry-title">Group Head, SUMSA Medical Mission - Garri Area</div>
               <div className="cv-entry-meta">Khartoum State · 06/2026</div>
               <p style={{ marginTop: 6 }}>
                 Led a field deployment of 32 students, 8 lab members, a pharmacist, and security, serving
-                600–650 patients in one of Khartoum's most war-affected areas — overseeing 6 offices from
+                600–650 patients in one of Khartoum's most war-affected areas - overseeing 6 offices from
                 clinics to health education.
               </p>
             </div>
             <div className="cv-entry">
-              <div className="cv-entry-title">Vice Head, Organizing Committee — SUMSA Medical Mission</div>
+              <div className="cv-entry-title">Vice Head, Organizing Committee - SUMSA Medical Mission</div>
               <div className="cv-entry-meta">Garri · 12/2025 – 08/2026</div>
             </div>
             <div className="cv-entry">
@@ -377,7 +377,7 @@ export default function CV() {
             </div>
 
             <Link to="/projects" className="project-link-card">
-              <div className="project-link-card-title">25 Medical Research Data Analysis Projects</div>
+              <div className="project-link-card-title">29 Medical Research Data Analysis Projects</div>
               <div className="project-link-card-meta">Freelance · Python · SPSS · 10/2025 – 10/2026</div>
               <div className="project-link-card-desc">
                 Infectious disease, psychiatry, ophthalmology, maternal health, and medical education
@@ -492,16 +492,16 @@ export default function CV() {
           <Reveal as="div" className="cv-section">
             <h3>Certifications &amp; Professional Development</h3>
             <ul style={{ color: 'var(--text-soft)', paddingLeft: 20 }}>
-              <li>Duolingo English Test 140/160 — 10/2026</li>
-              <li>IBM Data Science Professional Certificate — Coursera, 02/2024</li>
-              <li>DeepLearning.AI Mathematics for ML and Data Science — Coursera, 2025</li>
-              <li>Google Project Management Professional Certificate — Coursera, 2024</li>
-              <li>IBM Data Science Fundamentals with Python and SQL — Coursera, 2024</li>
-              <li>MITx 6.00.1x &amp; 6.00.2x, Introduction to CS &amp; Computational Thinking — edX, 2025</li>
-              <li>MIT Emerging Talent Program — Foundation Track, 2024</li>
-              <li>Certified Facilitator — IFMSA PRET Training, Egypt, 05/2022</li>
-              <li>IFMSA Online Global Health Advocacy (OGHA) Workshop — 09/2022 – 10/2022</li>
-              <li>Research Methodology Workshop — MedStat, 01/2021</li>
+              <li>Duolingo English Test 140/160 - 10/2026</li>
+              <li>IBM Data Science Professional Certificate - Coursera, 02/2024</li>
+              <li>DeepLearning.AI Mathematics for ML and Data Science - Coursera, 2025</li>
+              <li>Google Project Management Professional Certificate - Coursera, 2024</li>
+              <li>IBM Data Science Fundamentals with Python and SQL - Coursera, 2024</li>
+              <li>MITx 6.00.1x &amp; 6.00.2x, Introduction to CS &amp; Computational Thinking - edX, 2025</li>
+              <li>MIT Emerging Talent Program - Foundation Track, 2024</li>
+              <li>Certified Facilitator - IFMSA PRET Training, Egypt, 05/2022</li>
+              <li>IFMSA Online Global Health Advocacy (OGHA) Workshop - 09/2022 – 10/2022</li>
+              <li>Research Methodology Workshop - MedStat, 01/2021</li>
               <li>Member, MedSIN-Sudan Delegation to IFMSA March Meeting 2024 (online)</li>
             </ul>
           </Reveal>
@@ -509,14 +509,14 @@ export default function CV() {
           <Reveal as="div" className="cv-section">
             <h3>Languages</h3>
             <ul style={{ color: 'var(--text-soft)', paddingLeft: 20 }}>
-              <li>Arabic — Native</li>
-              <li>English — Fluent (C1), 600+ hours of intensive instruction</li>
+              <li>Arabic - Native</li>
+              <li>English - Fluent (C1), 600+ hours of intensive instruction</li>
             </ul>
           </Reveal>
 
           <Reveal as="div" style={{ marginTop: 8, marginBottom: 40 }}>
             <p style={{ fontSize: '0.85rem', color: 'var(--text-soft)' }}>
-              References available upon request — from SUMSA, SCSD, MedSIN-Sudan, MIT Emerging Talent
+              References available upon request - from SUMSA, SCSD, MedSIN-Sudan, MIT Emerging Talent
               Program, and freelance research clients.
             </p>
           </Reveal>

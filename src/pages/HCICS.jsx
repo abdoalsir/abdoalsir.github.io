@@ -15,7 +15,7 @@ export default function HCICS() {
       <div className="container">
         <Reveal>
           <span className="status-badge" style={{ background: 'rgba(22,163,74,0.15)', color: '#16a34a', borderColor: '#16a34a' }}>
-            ● Completed — MIT Emerging Talent Program Capstone
+            ● Completed - MIT Emerging Talent Program Capstone
           </span>
           <h1 className="section-title">
             Humanitarian Crisis Intelligence and Communication System (HCICS)
@@ -58,7 +58,7 @@ export default function HCICS() {
           <h2 style={{ fontSize: '1.3rem' }}>Why This Project</h2>
           <p>
             Sudan's ongoing conflict has produced a public health information breakdown alongside the
-            humanitarian crisis itself — fragmented reports, scattered geospatial data, and no shared
+            humanitarian crisis itself - fragmented reports, scattered geospatial data, and no shared
             picture of where displaced populations and health services actually overlap. HCICS was built
             to turn that fragmented data into actionable intelligence for public health decision-makers,
             supporting a shift from reactive crisis response toward an adaptive one.
@@ -75,17 +75,17 @@ export default function HCICS() {
           <div className="callout-grid">
             <div className="callout">
               <span className="callout-num">01</span>
-              <strong>Data Aggregation Engine</strong> — collects, cleans, and fuses structured
+              <strong>Data Aggregation Engine</strong> - collects, cleans, and fuses structured
               humanitarian and geospatial data (IOM DTM, HOT OSM) into a single source of truth.
             </div>
             <div className="callout">
               <span className="callout-num">02</span>
-              <strong>Crisis Analysis Core</strong> — geospatial analysis mapping the relationship between
+              <strong>Crisis Analysis Core</strong> - geospatial analysis mapping the relationship between
               displaced population centers and available health services.
             </div>
             <div className="callout">
               <span className="callout-num">03</span>
-              <strong>Communication Platform</strong> — a public-facing dashboard translating the analysis
+              <strong>Communication Platform</strong> - a public-facing dashboard translating the analysis
               into interactive maps and actionable insight.
             </div>
           </div>
