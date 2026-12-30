@@ -1048,5 +1048,48 @@
    }
   ],
   "status": "completed"
+ },
+ {
+  "id": 30,
+  "shortTitle": "Hypertension - Displaced Sudanese in Oman",
+  "fullTitle": "Hypertension Among Displaced Sudanese Adults, Al Buraimi, Oman 2026",
+  "category": "non-communicable-diseases",
+  "degreeType": "",
+  "year": 2026,
+  "sampleSize": "N = 258 adults",
+  "description": "Cross-sectional study of displaced Sudanese adults in Al Buraimi, Oman. Hypertension prevalence was 51.6% (95% CI 45.5-57.6%), 69.2% of those with hypertension were aware of their diagnosis, and only 15.8% had controlled blood pressure on treatment. Age, diabetes, family history and BMI were associated with hypertension.",
+  "researchQuestion": "How common is hypertension among displaced Sudanese adults in Oman, how well is it managed, and which factors are associated with it?",
+  "methods": [
+   "Chi-square, Fisher's exact and Monte Carlo exact tests",
+   "Welch's t-test",
+   "Cronbach's alpha",
+   "Multivariable binary logistic regression",
+   "Hypertension care cascade"
+  ],
+  "tools": [
+   "Python",
+   "pandas",
+   "statsmodels",
+   "SciPy",
+   "matplotlib"
+  ],
+  "githubLink": "https://github.com/abdoalsir/hypertension-displaced-sudanese-oman-2026",
+  "presentationLink": null,
+  "hasPresentation": false,
+  "figures": [
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/hypertension-displaced-sudanese-oman-2026/main/5_figures/fig03_care_cascade.png",
+    "caption": "Hypertension care cascade"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/hypertension-displaced-sudanese-oman-2026/main/5_figures/fig06_prevalence_by_age_and_sex.png",
+    "caption": "Prevalence by age and sex"
+   },
+   {
+    "url": "https://raw.githubusercontent.com/abdoalsir/hypertension-displaced-sudanese-oman-2026/main/5_figures/fig09_hypertension_forest_plot.png",
+    "caption": "Predictors of hypertension"
+   }
+  ],
+  "status": "completed"
  }
 ]

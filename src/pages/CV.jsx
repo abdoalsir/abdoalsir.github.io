@@ -7,7 +7,7 @@ import Photo from '../components/Photo.jsx'
 import { useSessions, sessionStats } from '../lib/data.js'
 
 const makeStats = (st) => [
-  { num: '29', label: 'Data analysis projects completed' },
+  { num: '30', label: 'Data analysis projects completed' },
   { num: '800+', label: 'Students served as SUMSA President' },
   { num: '13,000+', label: 'Documents archived from scratch' },
   { num: String(st.count), label: `Facilitation sessions, ${st.hours} hours` },
@@ -120,7 +120,7 @@ export default function CV() {
               <div className="cv-entry-title">Freelance Health Data Analyst</div>
               <div className="cv-entry-meta">Self-Employed · 10/2025 – 10/2026</div>
               <ul style={{ color: 'var(--text-soft)', paddingLeft: 20, marginTop: 8 }}>
-                <li>29 completed data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
+                <li>30 completed data analysis projects for MD, MBBS, Clinical Master, and Doctoral researchers across 10+ specialties</li>
                 <li>Full-service support: study design, data cleaning, regression modeling, survival analysis, diagnostic evaluation</li>
                 <li>11 thesis defense presentations prepared - all clients successfully defended</li>
                 <li>Tools: Python (pandas, NumPy, SciPy, statsmodels, scikit-learn, matplotlib, seaborn), SPSS, Excel</li>
@@ -377,7 +377,7 @@ export default function CV() {
             </div>
 
             <Link to="/projects" className="project-link-card">
-              <div className="project-link-card-title">29 Medical Research Data Analysis Projects</div>
+              <div className="project-link-card-title">30 Medical Research Data Analysis Projects</div>
               <div className="project-link-card-meta">Freelance · Python · SPSS · 10/2025 – 10/2026</div>
               <div className="project-link-card-desc">
                 Infectious disease, psychiatry, ophthalmology, maternal health, and medical education
