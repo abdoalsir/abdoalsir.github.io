@@ -34,7 +34,7 @@ export default function CV() {
             <a href="https://github.com/abdoalsir" target="_blank" rel="noreferrer">GitHub ↗</a><br />
             {PROFILE.linkedin && <a href={PROFILE.linkedin} target="_blank" rel="noreferrer">LinkedIn ↗</a>}
           </p>
-          <a href={CV_FILES.onePage} className="btn btn-outline cv-download" download>
+          <a href={CV_FILES.onePage} className="btn btn-primary cv-download" download>
             Download 1-Page CV
           </a>
           {CV_FILES.twoPage && (
@@ -81,7 +81,7 @@ export default function CV() {
             </div>
             <div className="cv-entry">
               <div className="cv-entry-title">Bachelor of Medicine, Bachelor of Surgery (MBBS)</div>
-              <div className="cv-entry-meta">Sudan University of Science and Technology · 11/2018 – 10/2026 · CGPA 3.24/4.0 · 22nd of 127 · Degree awarded 10/2026</div>
+              <div className="cv-entry-meta">Sudan University of Science and Technology · 11/2018 – 10/2026 · CGPA 3.24/4.0 · 20th of 127 · Degree awarded 10/2026</div>
               <p style={{ marginTop: 6 }}>
                 Maintained academic progression through the 2019 revolution (10-month closure), COVID-19
                 (6-month closure), a 2021 faculty strike (6 months), and ongoing displacement since the
